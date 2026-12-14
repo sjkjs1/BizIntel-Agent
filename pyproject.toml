@@ -5,7 +5,7 @@ requires-python = ">=3.14"
 dependencies = [
     "asyncmy>=0.3.0",
   "fastapi[standard]>=0.168.0",
-  "qdrant-client>=1.20.1",
+  "qdrant-client>=1.16,<1.17",
   "sqlalchemy>=2.1.10",
   "cryptography>=46.0.7",
   "elasticsearch[async]>=8,<9",
